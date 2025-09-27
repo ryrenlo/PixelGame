@@ -1,4 +1,4 @@
-const mobs = ["Creeper", "Skeleton", "Zombie"]
+const mobs = ["creeper", "skeleton", "zombie"]
 
 // Wait for DOM to load before accessing elements
 document.addEventListener('DOMContentLoaded', function() {
