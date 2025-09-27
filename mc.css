@@ -1,0 +1,233 @@
+/* .mobImg {
+  background-color: lightgoldenrodyellow;
+  padding: 10px;
+  border-radius: 10px;
+  width: 30%;
+  aspect-ratio: 1/1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+img {
+  width: 30%;
+  height: auto;
+  image-rendering: pixelated;
+  image-rendering: -moz-crisp-edges;
+  image-rendering: crisp-edges;
+  --pixelate: 10px;
+  filter: blur(var(--pixelate))
+} */
+/* Minecraft Grass Block Styled CSS */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Micro 5", sans-serif;
+  background: linear-gradient(135deg, #71AA34 0%, #8BC34A 25%, #71AA34 50%, #8BC34A 75%, #71AA34 100%);
+  background-size: 400% 400%;
+  animation: grassAnimation 10s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: #333;
+}
+
+@keyframes grassAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Minecraft-style title */
+h1 {
+  font-size: 5rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #5A7A2E;
+  text-shadow: 3px 3px 0 #3D5523, 
+               5px 5px 0 #2A3A18;
+  letter-spacing: 2px;
+  background-color: #8BC34A;
+  padding: 15px 25px;
+  border: 5px solid #5A7A2E;
+  box-shadow: 0 10px 0 #3D5523;
+  transform: rotate(-1deg);
+  position: relative;
+}
+
+h1::before, h1::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #5A7A2E;
+}
+
+h1::before {
+  top: -5px;
+  left: -5px;
+}
+
+h1::after {
+  bottom: -5px;
+  right: -5px;
+}
+
+/* Minecraft-style button */
+button {
+   font-family: "Micro 5", sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  background: linear-gradient(to bottom, #71AA34 0%, #5A7A2E 100%);
+  color: white;
+  border: 4px solid #3D5523;
+  padding: 12px 24px;
+  cursor: pointer;
+  text-shadow: 2px 2px 0 #3D5523;
+  box-shadow: 0 6px 0 #3D5523;
+  transition: all 0.1s;
+  margin: 10px;
+  position: relative;
+  overflow: hidden;
+}
+
+button:hover {
+  transform: translateY(2px);
+  box-shadow: 0 4px 0 #3D5523;
+  background: linear-gradient(to bottom, #7BB840 0%, #638C32 100%);
+}
+
+button:active {
+  transform: translateY(6px);
+  box-shadow: 0 0 0 #3D5523;
+}
+
+/* Game page container */
+#gamepage {
+  background-color: #8BC34A;
+  border: 8px solid #5A7A2E;
+  padding: 25px;
+  margin: 20px 0;
+  box-shadow: 0 10px 0 #3D5523, 
+              inset 0 0 20px rgba(61, 85, 35, 0.3);
+  max-width: 500px;
+  width: 100%;
+  position: relative;
+}
+
+#gamepage::before, #gamepage::after {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  background-color: #5A7A2E;
+}
+
+#gamepage::before {
+  top: -8px;
+  left: -8px;
+}
+
+#gamepage::after {
+  bottom: -8px;
+  right: -8px;
+}
+
+/* Counter text */
+#counter {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #3D5523;
+  text-shadow: 1px 1px 0 #8BC34A;
+  background-color: #A5D46A;
+  padding: 10px;
+  border: 3px solid #5A7A2E;
+}
+
+/* Mob image container */
+.mobImg {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  background-color: #A5D46A;
+  padding: 15px;
+  border: 4px solid #5A7A2E;
+  box-shadow: inset 0 0 10px rgba(61, 85, 35, 0.5);
+}
+
+/* Pixelated image effect */
+#img {
+  max-width: 200px;
+  image-rendering: pixelated;
+   --pixelate: 25px;
+  filter: blur(var(--pixelate, 0px));
+  transition: filter 0.3s ease;
+  border: 3px solid #3D5523;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Input field styling */
+input, datalist {
+   font-family: "Micro 5", sans-serif;
+  font-size: 2rem;
+  width: 100%;
+  max-width: 300px;
+  padding: 10px 15px;
+  border: 4px solid #5A7A2E;
+  background-color: #A5D46A;
+  color: #3D5523;
+  box-shadow: inset 0 0 5px rgba(61, 85, 35, 0.5);
+}
+
+input:focus {
+  outline: none;
+  border-color: #3D5523;
+  box-shadow: inset 0 0 10px rgba(61, 85, 35, 0.7);
+}
+
+/* Completion message */
+#Wowthattookawhilebutatleastudidit {
+  font-size: 5rem;
+  text-align: center;
+  margin-top: 30px;
+  color: #5A7A2E;
+  text-shadow: 2px 2px 0 #3D5523;
+  background-color: #8BC34A;
+  padding: 15px 25px;
+  border: 5px solid #5A7A2E;
+  box-shadow: 0 8px 0 #3D5523;
+  display: none;
+  transform: rotate(1deg);
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.5rem;
+    padding: 10px 15px;
+  }
+  
+  #gamepage {
+    padding: 15px;
+  }
+  
+  button {
+    font-size: 2.5rem;
+    padding: 10px 20px;
+  }
+}

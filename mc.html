@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="mc.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Micro+5&display=swap" rel="stylesheet">
+</head>
+
+<body onload="pageload()">
+  <h3 id="Wowthattookawhilebutatleastudidit">Wow that took a while but at least u did it</h3>
+  <h1 id="title">Minecraft Pixel Guesser</h1>
+  <button id=startButton onclick="startgame()">Start Game</button>
+  <div id="gamepage">
+    <h3 id="counter">Mobs Left: 3/3</h3>
+    <div class="mobImg">
+      <img id="img" src="mc.img/Creeper.png"/>
+    </div>
+    <form onsubmit="submitGuess(event); return false;">
+<input list="options" id="myInput" name="myInput"/>
+      <datalist id="options">
+         
+      </datalist>
+      <button type="submit" id="submitButton" >Submit</button>
+    </form>
+  </div>
+  <script src="mc.js"></script>
+</body>
+
+</html>
